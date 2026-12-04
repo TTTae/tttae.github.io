@@ -7,19 +7,18 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a 3rd-year PhD student at Dartmouth College advised by Prof. [Yujun Yan](https://sites.google.com/umich.edu/yujunyan/home).
+I am a 4th-year PhD student at Dartmouth College advised by Prof. [Yujun Yan](https://sites.google.com/umich.edu/yujunyan/home).
 Previously, I received my CS master's degree from University of Virginia, advised by Prof. [Jundong Li](http://www.ece.virginia.edu/~jl6qk/). My [CV](https://tttae.github.io/zheng_huang.pdf).
 
 
 Research Interest
 ===
-I am interested in **Foundation Models** and **Machine Learning**, including:
-
-   * **Foundation Model Post-Training**: I aim to shape reasoning behaviors in language models to better align with human thinking.
-My work focuses on supervised fine-tuning and inference-time methods for LLMs and diffusion-based language models. I also extend my research to interdisciplinary domains such as neuroscience.
+  
+   * **LLM post-training and AI agents**: My research aims to advance personalized AI agents and AI-driven scientific discovery, particularly in neuroscience.
 
 
-   * **Graph Machine Learning**: I study graph learning frameworks that generalize across heterogeneous relational data, with applications to recommender systems and real-world tasks.
+   * **Graph Machine Learning**: I study graph learning methods that generalize across heterogeneous relational data, with applications to recommender systems.
+
 
 
 
