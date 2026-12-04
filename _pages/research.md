@@ -7,6 +7,17 @@ author_profile: true
 {% include base_path %}
 
 
+From Feedback to Preferences: Adaptive Memory for Personalized Agents
+========
+* In submission
+ * Investigated a memory framework for personalized LLM agents under erroneous or incidental user feedback and preference drift.
+ * Formulated a neuroscience-inspired energy objective that uses relationships among user preferences to infer unobserved preferences and regularization to limit error amplification.
+ * Derived iterative energy-descent updates for preference inference and trained a PPO policy to edit memory from interaction feedback, optimizing future personalization performance.
+ * Achieved state-of-the-art performance on agent personalization benchmarks and conducted in-depth research on agent memory and personalized LLM agents.
+
+
+
+
 
 Seeing Through the Brain: New Insights from Decoding Visual Stimuli with fMRI
 ========
