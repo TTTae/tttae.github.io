@@ -7,6 +7,19 @@ author_profile: true
 {% include base_path %}
 
 
+
+Seeing Through the Brain: New Insights from Decoding Visual Stimuli with fMRI
+========
+* __Zheng Huang__, Enpei Zhang, Yinghao Cai, Weikang Qiu, Carl Yang, Elynn Chen, Xiang Zhang, Rex Ying, Dawei Zhou, Yujun Yan
+* International Conference on Learning Representations (ICLR 2026, Oral, 1.2% of submissions) [[Arxiv]](https://arxiv.org/abs/2510.16196)
+
+  * Proposed PRISM, a fMRI decoding framework that uses language models as a brain-aligned intermediate representation for diffusion-based image reconstruction.
+  * Supervised fine-tuned a language model on structured, object-centric text to align textual representations with fMRI signals.
+  * Designed an agentic prompt optimization loop that iteratively discovers brain-aligned object attributes and
+relationships.
+  * Introduced an object-centric diffusion framework with spatially grounded cross-attention for text-guided image generation.
+  * Conducted systematic analyses of supervised fine-tuning in large language models, and inference behavior in diffusion models.
+
 Diffusion Language Model Inference with Monte Carlo Tree Search
 ======
 * __Zheng Huang__, Kiran Ramnath, Yueyan Chen, Aosong Feng, Sangmin Woo, Balasubramaniam Srinivasan, Zhichao Xu, Kang Zhou, Shuai Wang, Haibo Ding, Lin Lee Cheong
@@ -16,20 +29,6 @@ Diffusion Language Model Inference with Monte Carlo Tree Search
   * Developed an MCTS-based decoding framework to improve long-horizon reasoning under token-level uncertainty.
   * Designed uncertainty-aware rewards and confidence-guided filtering to enable principled reasoning without additional training.
   * Conducted extensive empirical and theoretical analyses of reasoning and sampling strategies in large language models.
-
-
-
-Seeing Through the Brain: New Insights from Decoding Visual Stimuli with fMRI
-========
-* __Zheng Huang__, Enpei Zhang, Yinghao Cai, Weikang Qiu, Carl Yang, Elynn Chen, Xiang Zhang, Rex Ying, Dawei Zhou, Yujun Yan
-* Under Review [[Arxiv]](https://arxiv.org/abs/2510.16196)
-
-  * Proposed PRISM, a fMRI decoding framework that uses language models as a brain-aligned intermediate representation for diffusion-based image reconstruction.
-  * Supervised fine-tuned a language model on structured, object-centric text to align textual representations with fMRI signals.
-  * Designed an agentic prompt optimization loop that iteratively discovers brain-aligned object attributes and
-relationships.
-  * Introduced an object-centric diffusion framework with spatially grounded cross-attention for text-guided image generation.
-  * Conducted systematic analyses of supervised fine-tuning in large language models, and inference behavior in diffusion models.
 
 
 
